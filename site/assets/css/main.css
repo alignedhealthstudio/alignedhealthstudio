@@ -1,24 +1,27 @@
 /* ===== CSS Variables ===== */
-/* Palette taken from the Aligned Health Studio logo: deep navy, antique gold, cream.
+/* Aligned Health Studio brand palette: deep navy #0b1c34, gold #c9a857,
+   warm sand #ded6a5, on a cream ground. These three are the brand spec and are
+   canonical; the CV uses the same navy and gold.
    --gold is a fill/rule colour only (it fails AA as text on cream); text-coloured
    links and icons use --accent instead. */
 :root {
   --bg: #fdfbf7;
   --bg-alt: #f5f1e8;
-  --text: #0d1b3e;
+  --text: #0b1c34;
   --text-muted: #5a6580;
-  --gold: #c9a227;
+  --gold: #c9a857;
   --gold-soft: #f0e6c8;
+  --sand: #ded6a5;
   --accent: #7a5f14;
   --accent-light: #f6efdb;
   --border: #e7e0ce;
   --card-bg: #ffffff;
   --nav-bg: rgba(253, 251, 247, 0.95);
-  --on-gold: #0d1b3e;
-  --shadow-sm: 0 1px 2px rgba(13, 27, 62, 0.05);
-  --shadow: 0 1px 3px rgba(13, 27, 62, 0.1), 0 1px 2px rgba(13, 27, 62, 0.06);
-  --shadow-md: 0 4px 6px -1px rgba(13, 27, 62, 0.1), 0 2px 4px -1px rgba(13, 27, 62, 0.06);
-  --shadow-lg: 0 10px 15px -3px rgba(13, 27, 62, 0.12), 0 4px 6px -2px rgba(13, 27, 62, 0.06);
+  --on-gold: #0b1c34;
+  --shadow-sm: 0 1px 2px rgba(11, 28, 52, 0.05);
+  --shadow: 0 1px 3px rgba(11, 28, 52, 0.1), 0 1px 2px rgba(11, 28, 52, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(11, 28, 52, 0.1), 0 2px 4px -1px rgba(11, 28, 52, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(11, 28, 52, 0.12), 0 4px 6px -2px rgba(11, 28, 52, 0.06);
   --radius: 0.5rem;
   --radius-lg: 0.75rem;
   --max-width: 1200px;
@@ -29,18 +32,18 @@
 }
 
 [data-theme="dark"] {
-  --bg: #0d1b3e;
-  --bg-alt: #132549;
+  --bg: #0b1c34;
+  --bg-alt: #11263f;
   --text: #f5efe0;
   --text-muted: #a9b4cc;
-  --gold: #c9a227;
+  --gold: #c9a857;
   --gold-soft: #3a3018;
-  --accent: #d9b44a;
-  --accent-light: #1d2e57;
-  --border: #2a3b63;
-  --card-bg: #132549;
-  --nav-bg: rgba(13, 27, 62, 0.95);
-  --on-gold: #0d1b3e;
+  --accent: #d9bc74;
+  --accent-light: #1b2f4d;
+  --border: #283c59;
+  --card-bg: #11263f;
+  --nav-bg: rgba(11, 28, 52, 0.95);
+  --on-gold: #0b1c34;
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
   --shadow: 0 1px 3px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.2);
   --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
@@ -338,8 +341,8 @@ section {
 }
 
 .btn-gold:hover {
-  background: #b8921f;
-  border-color: #b8921f;
+  background: #b1944d;
+  border-color: #b1944d;
   color: var(--on-gold);
   box-shadow: var(--shadow-md);
 }
@@ -888,7 +891,7 @@ section {
 }
 
 [data-theme="dark"] .site-footer {
-  background: #08122c;
+  background: #071221;
   border-top: 1px solid var(--border);
 }
 
