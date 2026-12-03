@@ -551,6 +551,40 @@ section {
 }
 
 /* ===== Services / offers ===== */
+/* ===== Testimonials ===== */
+.quote-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.quote-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.quote-card blockquote p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text);
+}
+
+.quote-card blockquote p + p {
+  margin-top: 0.75rem;
+}
+
+.quote-card figcaption {
+  margin-top: 1rem;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
 .offer-list {
   display: flex;
   flex-direction: column;
